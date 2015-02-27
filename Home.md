@@ -18,7 +18,7 @@ Make a wand if you haven't already, see above. Then, just hold the item and righ
 
 | Permission Node | Description | No-perms Default |
 | --------------- | ----------- | ---------------- |
-| ifill.command | Lets you use /fill | OPs Only |
+| `ifill.command` | Lets you use /fill | OPs Only |
 
 ## Todo:
 * Make the command support direct filling without wands
