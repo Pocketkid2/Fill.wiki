@@ -20,6 +20,19 @@ Make a wand if you haven't already, see above. Then, just hold the item and righ
 | --------------- | ----------- | ---------------- |
 | `ifill.command` | Lets you use /fill | OPs Only |
 
+## Configuration
+
+| Config value | Type | Description |
+| ------------ | ---- | ----------- |
+| `fill-message` | Boolean `true`/`false` | Whether a message is displayed each time you fill a container |
+| `fill-sound` | Boolean `true`/`false` | Whether a sound is played each time you fill a container |
+| `worlds` | String List (See below) | List of world names in which the wand will work |
+
+### Details on string list
+    configpath:
+      - value1
+      - value2
+
 ## Todo:
 * Make the command support direct filling without wands
 * Make wands support custom names
