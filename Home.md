@@ -12,13 +12,14 @@ Hold an item that you want to create a wand for, and type `/fill`.
 Hold the wand that you want to change back to normal, and type `/fill`.
 
 ### Filling a container
-Make a wand if you haven't already, see above. Then, just hold the item and right click a container.
+Make a wand if you haven't already, see above. Then, just hold the item in your main hand and right click a container.
 
 ## Permissions
 
 | Permission Node | Description | No-perms Default |
 | --------------- | ----------- | ---------------- |
 | `ifill.command` | Lets you use /fill | OPs Only |
+| `ifill.use` | Lets you use a wand | OPs Only |
 
 ## Configuration
 
@@ -27,11 +28,6 @@ Make a wand if you haven't already, see above. Then, just hold the item and righ
 | `fill-message` | Boolean `true`/`false` | Whether a message is displayed each time you fill a container |
 | `fill-sound` | Boolean `true`/`false` | Whether a sound is played each time you fill a container |
 | `worlds` | String List (See below) | List of world names in which the wand will work |
-
-### Details on string list
-    configpath:
-      - value1
-      - value2
 
 ## Todo:
 * Make the command support direct filling without wands
